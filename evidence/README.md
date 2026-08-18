@@ -1,0 +1,1 @@
+This folder contains synthetic demonstration evidence only. Do not add real worker photographs, medical records, or identifiable personnel information.
